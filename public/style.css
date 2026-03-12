@@ -1,0 +1,54 @@
+body{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+.container{
+    margin-top: 70px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: aqua;
+    padding: 30px;
+    width: 300px;
+    height: 300px;
+    padding-top: 70px;
+    border-radius: 7%;
+
+}
+
+button {
+  background-color: blue; /* button color */
+  color: white; /* text color */
+  padding: 10px 20px; /* top-bottom, left-right padding */
+  border: none; /* removes default border */
+  border-radius: 5px; /* rounded corners */
+  cursor: pointer; /* pointer on hover */
+  font-size: 16px; /* text size */
+  width: 270px;
+}
+
+.my-button:hover {
+  background-color: darkblue; /* color when hovered */
+}
+.reg-container{
+    background-color: aqua;
+    padding: 20px;
+    border-radius: 7%;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    justify-content: center;
+    align-items: center;
+}
+.reg-container input {
+    height: 40px;
+    width: 400px;
+    padding-left: 10px;
+}
+.reg-container button {
+    width: 150px;
+}
+
